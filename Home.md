@@ -8,3 +8,7 @@ k2hr3_utils contains tools for K2HR3 that are independent of K2HR3 itself. k2hr3
 # FAQ
 
 See the [FAQ](FAQ) page.
+
+# AntPickax
+
+[AntPickax](https://antpick.ax/) is an open source team in [Yahoo Japan Corporation](https://about.yahoo.co.jp/info/en/company/).
