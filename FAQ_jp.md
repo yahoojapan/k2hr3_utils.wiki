@@ -1,10 +1,14 @@
 # FAQ[![To English](../wiki/images/jp.png)](FAQ)
 
-## devclusterの動作環境を教えてください。
+## devcluster
 
-Debian系または、RedHat系のLinuxでテストしています。詳細は、 https://k2hr3.antpick.ax/setup.html をご確認ください。
+### K2HR3の動作環境を教えてください。
 
-## ログの確認方法を教えてください。
+CentOS, Debian, Fedora, Ubuntu上で動作確認済みです。　
+
+その他主要な依存パッケージのバージョンなどの詳細は、 https://k2hr3.antpick.ax/setup.html をご確認ください。
+
+## K2HR3の最新のログを確認したいのですが。
 
 Node.jsのログは、モジュールのホームディレクトリ配下のlogディレクトリの下に出力されます。
 ```
