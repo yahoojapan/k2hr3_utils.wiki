@@ -7,7 +7,4 @@ k2hr3_utils contains tools for K2HR3 that are independent of K2HR3 itself. k2hr3
 
 # FAQ
 
-## Tell me the recommended environment for devcluster.
-
-See the https://k2hr3.antpick.ax/setup.html page.
-
+See the [FAQ](FAQ) page.
