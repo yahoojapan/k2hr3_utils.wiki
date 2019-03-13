@@ -1,14 +1,12 @@
-# FAQ[![To English](../wiki/images/jp.png)](FAQ)
+# devcluster
 
-## devcluster
-
-### K2HR3の動作環境を教えてください。
+## K2HR3の動作環境を教えてください。
 
 CentOS, Debian, Fedora, Ubuntu上で動作確認済みです。　
 
 その他主要な依存パッケージのバージョンなどの詳細は、 https://k2hr3.antpick.ax/setup.html をご確認ください。
 
-### K2HR3の最新のログを確認したいのですが。
+## K2HR3の最新のログを確認したいのですが。
 
 Node.jsのログは、モジュールのホームディレクトリ配下のlogディレクトリの下に出力されます。
 ```
