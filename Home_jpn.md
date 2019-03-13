@@ -8,3 +8,7 @@ K2HR3ユーティリティは、K2HR3本体から独立したツール類の総�
 # FAQ
 
 [FAQ](FAQ_jpn)ページを見てください。
+
+# AntPickax
+
+[AntPickax](https://antpick.ax/) は、[ヤフージャパン](https://about.yahoo.co.jp/)でオープンソースを開発しています。
