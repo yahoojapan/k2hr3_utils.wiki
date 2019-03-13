@@ -7,8 +7,4 @@ K2HR3ユーティリティは、K2HR3本体から独立したツール類の総�
 
 # FAQ
 
-## devclusterの動作環境を教えてください。
-
-https://k2hr3.antpick.ax/setup.html をみてください。
-
-
+[FAQ](FAQ)ページを見てください。
